@@ -1467,7 +1467,7 @@
       }
 
       function initCalendar(settings) {
-        const title = ("Walimatulurus " + String(settings.coupleShortName));
+        const title = ("Kenduri Kesyukuran " + String(settings.coupleShortName));
         const location = (String(settings.venueName) + ", " + String(settings.venueAddress));
         const inviteUrl = settings.deploymentUrl || window.location.href;
         const description = ("Jemputan Majlis Perkahwinan " + String(settings.groomFullName) + " & " + String(settings.brideFullName) + ". Lokasi: " + String(location) + ". Kad Digital: " + String(inviteUrl));
@@ -1495,7 +1495,7 @@
           }
 
           const nowUTC = toICSDateUTC(new Date());
-          const uid = ("walimatulurus-" + String(settings.eventDateISO) + "-" + String(Date.now()) + "@kadkahwin");
+          const uid = ("Kenduri Kesyukuran-" + String(settings.eventDateISO) + "-" + String(Date.now()) + "@kadkahwin");
           const icsLines = [
             'BEGIN:VCALENDAR',
             'VERSION:2.0',
@@ -1602,7 +1602,7 @@
 
       function renderPageContent(data) {
         const s = data.settings;
-        document.title = 'Walimatulurus | ' + s.coupleShortName;
+        document.title = 'Kenduri Kesyukuran | ' + s.coupleShortName;
         document.getElementById('host-label').textContent = s.hostLabel || 'Keluarga Pengantin';
         document.getElementById('invitation-text').textContent = s.invitationText || '';
         document.getElementById('wish-message').placeholder = 'Selamat pengantin baru ' + s.coupleShortName + '...';
